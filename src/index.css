@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #006837;
+  --gray-light: #D3D3D3;
+  --bg-selected: var(--primary);
+
+}
+
+body {
+  font-family: 'Roboto';
+}
+
+
+
+
+@font-face {
+  font-family: "Roboto";
+  /* font-weight: 700; */
+  font-style: normal;
+  src: local("Roboto"),
+    url("../src/assets/fonts/Roboto-Regular.ttf") format("opentype");
+}
+
+@font-face {
+  font-family: "Roboto-Bold";
+  font-weight: 700;
+  font-style: normal;
+  src: local("Roboto"),
+    url("../src/assets/fonts/Roboto-Regular.ttf") format("opentype");
+}
+
+/* Input */
+
+.ant-input-affix-wrapper-focused {
+  box-shadow: none !important;
+}
+
+
+
+/* Typography */
+
+
+.text-sm {
+  font-size: 12px;
+}
+
+.text-md {
+  font-size: 14px;
+}
+
+.text-lg {
+  font-size: 16px;
+}
+
+
+
+
+/* Heading */
+.heading-xs {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.heading-sm {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.heading-md {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.heading-lg {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+
+
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+  transition: background-color 5000s ease-in-out 0s;
+  -webkit-text-fill-color: #000 !important;
+}
+
+
+
+
+
+
+
+
+/* Ant design menu items /
+
+/* General Sidebar Styling */
+.sidebar-menu-color {
+  color: black;
+}
+
+.ant-menu-submenu-title {
+  color: black !important;
+  padding-left: 12px !important;
+}
+
+
+
+.ant-menu-inline.ant-menu-root .ant-menu-submenu-title {
+  padding-left: 0px !important;
+  font-weight: 500 !important;
+}
+
+li.ant-menu-submenu.ant-menu-submenu-inline {
+  padding-left: 8px;
+
+
+}
+
+li.ant-menu-item.ant-menu-item-only-child {
+  padding-left: 36px !important;
+  font-weight: 500 !important;
+}
+
+.ant-menu-item-selected a:active {
+  color: white;
+  margin-right: 10px;
+}
+
+.ant-menu-light .ant-menu-submenu-selected>.ant-menu-submenu-title,
+.ant-menu-light>.ant-menu .ant-menu-submenu-selected>.ant-menu-submenu-title {
+  color: var(--bg-selected);
+}
+
+.ant-menu-item-selected {
+  color: white !important;
+  background-color: var(--bg-selected) !important;
+  margin-right: 10px;
+}
+
+aside.ant-layout-sider.ant-layout-sider-dark {
+  max-width: 220px !important;
+  width: 220px !important;
+}
+
+li.ant-menu-item {
+  padding-left: 24px !important;
+}
+
+ul>li.ant-menu-item {
+  padding-left: 7px !important;
+}
+
+ul>li.ant-menu-submenu {
+  padding-left: 0px !important;
+}
+
+ul>li.ant-menu-submenu>div>svg {
+  margin-left: 7px;
+}
+
+
+/* Custom Scrollbar Styling */
+aside.ant-layout-sider.ant-layout-sider-dark {
+  overflow-y: auto;
+}
+
+aside.ant-layout-sider.ant-layout-sider-dark::-webkit-scrollbar {
+  width: 6px;
+}
+
+aside.ant-layout-sider.ant-layout-sider-dark::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.ant-table-thead>tr>th {
+  background-color: var(--primary) !important;
+  color: white !important;
+  border-right: none !important;
+}
+
+/* handle sorter icons style */
+.ant-table-column-sorter-inner {
+  color: lightgray ;
+}
+ 
+.ant-table-column-sorter-up.active {
+  color: white !important;
+}
+
+
+.ant-table-column-sorter-down.active {
+  color: white !important;
+}
+
+
+
+
+.custom-ant-table .ant-table {
+  border-collapse: collapse !important;
+}
+
+/* .even-row {
+  background-color: #fafafa;
+}
+
+.odd-row {
+  background-color: #ffffff;
+} */

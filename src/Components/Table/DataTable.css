@@ -1,0 +1,31 @@
+td{
+  color: #4B5563;
+}
+.custom-ant-table .ant-table {
+  border-collapse: collapse !important;
+}
+
+.even-row {
+  background-color: #C5E1CE26;
+}
+
+.odd-row {
+  background-color: #ffffff;
+}
+
+.table-wrapper {
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 0.5rem;
+}
+
+
+.ant-dropdown-trigger.ant-table-filter-trigger{
+  color: lightgray;
+}
+.ant-dropdown-trigger.ant-table-filter-trigger:hover {
+  color: white;
+}
+.ant-dropdown-trigger.ant-table-filter-trigger.active {
+  color: white;
+}

@@ -1,0 +1,9 @@
+.ant-select-single .ant-select-selector {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.ant-select-dropdown .ant-select-item-option-content {
+  font-size: 12px;
+  font-weight: 500;
+}

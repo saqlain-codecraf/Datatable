@@ -1,0 +1,12 @@
+@font-face {
+  font-family: "Roboto-Regular";
+  font-weight: 600;
+  font-style: normal;
+  src: local("Roboto-Regular"), url("Roboto-Regular.ttf") format("opentype");
+}
+@font-face {
+  font-family: "Roboto-Bold";
+  font-weight: 700;
+  font-style: normal;
+  src: local("Roboto-Bold"), url("Roboto-Bold.ttf") format("opentype");
+}

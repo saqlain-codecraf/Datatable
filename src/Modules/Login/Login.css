@@ -1,0 +1,10 @@
+.login-baner-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* 50% black overlay */
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  color: white;
+  top: 0;
+}
